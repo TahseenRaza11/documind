@@ -138,8 +138,6 @@ documind/
 
 ---
 
-## Interview talking points
-
 1. **Why overlapping chunks?** — Sliding window with overlap preserves semantic context that would be lost at hard boundaries.
 2. **Why cosine similarity?** — Direction-based similarity works better than Euclidean distance for high-dimensional embeddings.
 3. **Why SentenceTransformers locally?** — Zero latency, no API cost, and `all-MiniLM-L6-v2` is optimized for semantic similarity tasks.
@@ -148,4 +146,4 @@ documind/
 
 ---
 
-Built by [Your Name] · eTeam AI Internship Project
+Built by Tahseen Raza
